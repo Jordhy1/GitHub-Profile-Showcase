@@ -26,3 +26,24 @@ A clean, dark GitHub profile README layout for **Jordhy1**.
 <p align="center">
   <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind,php,laravel,nodejs,postgres,supabase,git,github&perline=7" alt="Technology stack" />
 </p>
+
+---
+
+## GitHub Statistics
+
+<p align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Jordhy1&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub statistics" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Jordhy1&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
+</p>
+
+## Contribution Activity
+
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Jordhy1&theme=tokyo-night&hide_border=true&area=true" width="100%" alt="Contribution activity graph" />
+</p>
+
+---
+
+<p align="center">
+  <i>Learning by building, one project at a time.</i>
+</p>
